@@ -1,8 +1,10 @@
 Feature Backlog:
 
-- Create Character and Inventory 
+- Develop Story / Game Rules
+
+- Character and Inventory 
       - implement Character persistance 
-- Create High-Scores / leaderboard
+- High-Scores / leaderboard
       - implement leaderboard persistance
 - Illustrate / develop / Integrate GUI
 - Design and implement individual rooms
@@ -10,7 +12,7 @@ Feature Backlog:
 - Random Dice generator class for skill checks
 - Create Item list / weight system
 - Experience system / point allocation
-- process variable user input
+- Processing of variable user input
 
 - Consider and Design JUnit tests
 - Create JDocs / Instruction documentation
