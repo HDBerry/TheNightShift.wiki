@@ -4,17 +4,11 @@ Sprint 3: In-Progress
 
 1. Implement individual rooms
 2. Implement Skill checks
-
 3. Implement leaderboard
-
 4. Delete Character
-
 5. Award Experience
-
 6. Build Executable
-
 7. Test Manual/JUnit
-
 
 Sprint 2: Completed
 1. Integrate GUI --> Done
