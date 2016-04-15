@@ -11,14 +11,23 @@ Sprint 3: In-Progress
 7. Test Manual/JUnit
 
 Sprint 2: Completed
+
 1. Integrate GUI --> Done
+
 2. Dice Generator --> Done
+
 3. Character and Inventory --> Done
+
 4. Character Persistence --> Done
+
 5. Item List --> Done
+
 6. Exp System --> Done
+
 7. Basic Command --> Done
+
 8. Basic Navigation --> Done
+
 
 Sprint 1: Completed
 1. Documentation --> Done
