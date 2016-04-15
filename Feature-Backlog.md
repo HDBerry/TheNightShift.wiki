@@ -3,7 +3,6 @@
 Sprint 3: In-Progress 
 
 1. Implement individual rooms
-
 2. Implement Skill checks
 
 3. Implement leaderboard
