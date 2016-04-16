@@ -2,12 +2,16 @@ Because all interactions are through the GUI, here are all the tests we have imp
 
 Character.java
 * Created a character with all stats set to zero
+
 Expected: Strength, Reflex, Intelligence, Perception, Dexterity, and Luck were all set to zero
+
 Result: Pass
 
 Items.java
 * Populates the list using items.txt 
+
 Expected: populates list with the Name of the item, the weight and the value
+
 Result: Pass
 
 *************************
