@@ -136,6 +136,7 @@ Result: Pass
 
 Expected: Strength should be 7 in the upper right, Exp should be 3
 Result: Pass
+*******************************************************************************
 
 -----
 
