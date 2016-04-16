@@ -86,11 +86,11 @@ Errors - some rooms do not show exits, minor error
 * implement exits for every room.
 *******************************************************************************
 
-=====
+-----
 
 Command Line - Connor Nelson
 
------
+=====
 
 * Load existing (or create new) character
 
@@ -114,7 +114,7 @@ Result: Pass
 Expected: The GUI should close and the program should end
 Result: Pass
 
------
+=====
 
 * Create new character with default stats, but only 5 strength
 * Type "level strength 2" into command line
@@ -122,4 +122,4 @@ Result: Pass
 Expected: Strength should be 7 in the upper right, Exp should be 3
 Result: Pass
 
-=====
+-----
