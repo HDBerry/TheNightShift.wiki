@@ -123,3 +123,28 @@ Expected: Strength should be 7 in the upper right, Exp should be 3
 Result: Pass
 
 -----
+
+*******************************************************************************
+
+-----
+
+GUI Test - Kunal Lanjewar
+
+=====
+* Create new character via GUI.
+  Result: Passed
+
+* Set Name and attributes such as Strength, Reflex, Etc.  
+  Result: Passed
+
+* On Stats page, Dexterity points are not aligned. 
+
+* Enter Room by command go Kitchen, or room name.
+  Result: Passed
+
+* Roll command rolls dice and should show dice rolling.
+  Result: Passed
+
+* Incorrect go command display "You can't go that way message" 3 time.
+  Result: Failed
+ 
