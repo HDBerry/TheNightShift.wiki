@@ -85,3 +85,41 @@ After creating a new Character test, using the GUI, the room navigation was test
 Errors - some rooms do not show exits, minor error
 * implement exits for every room.
 *******************************************************************************
+
+=====
+
+Command Line - Connor Nelson
+
+-----
+
+* Load existing (or create new) character
+
+* Type roll into command line
+
+Expected: The dice should be rolled 3 times, the console should output the combined total of the rolls, the command line should be locked during the rolls
+Result: Pass
+
+* Type clear into command line
+
+Expected: The command line should have no text except the upper "Command History"
+Result: Pass
+
+* Type help into command line
+
+Expected: The command line should list out a few basic commands
+Result: Pass
+
+* Type exit into command line
+
+Expected: The GUI should close and the program should end
+Result: Pass
+
+-----
+
+* Create new character with default stats, but only 5 strength
+* Type "level strength 2" into command line
+
+Expected: Strength should be 7 in the upper right, Exp should be 3
+Result: Pass
+
+=====
