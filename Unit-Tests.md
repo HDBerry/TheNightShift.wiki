@@ -139,12 +139,7 @@ Result: Pass
 
 -----
 
-*******************************************************************************
-
------
-
 GUI Test - Kunal Lanjewar
-
 =====
 * Create new character via GUI.
   Result: Passed
