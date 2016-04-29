@@ -1,4 +1,4 @@
-# #This file contains team member's name and their associated GitHub ID
+### This file contains team member's name and their associated GitHub ID
 
 Connor Nelson: ConnorNelson
 
