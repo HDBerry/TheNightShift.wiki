@@ -1,1 +1,1 @@
-![Use Case Diagram](https://github.com/HDBerry/TheNightShift/blob/master/docs/Use_Case_Diagram.PNG)
+![](http://i.imgur.com/74IbveM.png)
