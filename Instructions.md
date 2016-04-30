@@ -1,3 +1,16 @@
+**Compiling Instructions:**
+Requirements: Java 8+ (Especially a version which comes with JavaFX included)
+
+The game.sh file provided should compile and run the game on Linux.
+
+Alternatively, you can set it up in an IDE (this has been tested primarily in IntelliJ).
+Set the src folder as a source folder, assets folder as a resource folder, and data folder as a resource folder.
+This exact process has worked for all of our team members, if it doesn't work for you, **PLEASE CONTACT US**.
+
+
+*****
+
+**Game Instructions:**
 The Night Shift is an adventure game in which the user must discover how to interact with their environment and ultimately steal and escape with items from various rooms. You can go into the kitchen, living room, bedroom, basement, and garage. Each has various commands that the user must discover in order to interact with the room, as well as a few basic commands for getting around the house.
 
 The game starts by creating a new character. In this stage, you create a character name and spend up to 60 ability points into the various available skills. Alternatively, you can load an already created character.
