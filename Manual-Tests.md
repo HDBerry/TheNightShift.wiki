@@ -226,3 +226,66 @@ STATUS: Passed
 ->take cash
 	Cash is added to your inventory.
 STATUS: Passed
+
+******************************************************************
+
+Tests for basement
+
+* Create new character
+* Go inside
+* Go basement
+
+Take vault
+* Roll against strength
+* If roll <= strength
+    * Then take vault
+    * Else attempt escape 
+Status: Passed
+
+Take katana
+* Roll against reflex
+* If roll <= reflex
+    * Then take vault
+    * Else attempt escape
+Status: Passed
+
+Take keyboard
+* Roll against intelligence
+* If roll <= intelligence
+    * Then take vault
+    * Else attempt escape
+Status: Passed
+
+Take ring
+* Roll against perception
+* If roll <= perception
+    * Then take vault
+    * Else attempt escape
+Status: Passed
+
+Take pot
+* Roll against dexterity
+* If roll <= dexterity
+    * Then take vault
+    * Else attempt escape
+Status: Passed
+
+Look armor
+* Output "You notice a fancy Japanese sword"
+Status: Passed
+
+Look doll
+* Output "You notice some nice jewelery"
+Status: Passed
+
+Look furnace
+* Output "You notice some expensive looking pots and pans"
+Status: Passed
+
+Look vault
+* Output "It's a vault..."
+Status: Passed
+
+Look computer
+* Output "Computer, mouse, keyboard, and monitor--what more could you need?"
+Status: Passed
