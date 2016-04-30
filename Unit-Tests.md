@@ -156,3 +156,73 @@ GUI Test - Kunal Lanjewar
 * Incorrect go command display "You can't go that way message" 3 time.
   Result: Failed
  
+******************************************************************
+Tests for Garage.java
+Once a character is created, navigate from the outside to the garage by
+->go inside ->go kitchen ->go garage.
+Once in the Garage, here are the different tests:
+->turn on lights OR turn lights OR switch lights OR turn on the lights
+	This updates the description to show what you can see now.
+STATUS: Passed
+
+->turn on lights OR turn lights OR switch lights OR turn on the lights
+	This updates the description to show what you can see now.
+->open toolbox
+	This will allow the player to take from the toolbox.
+STATUS: Passed
+
+->turn on lights OR turn lights OR switch lights OR turn on the lights
+	This updates the description to show what you can see now.
+->open toolbox
+	This will allow the player to take from the toolbox.
+->take crowbar
+	Crowbar is added to the player’s inventory
+STATUS: Passed
+
+->turn on lights OR turn lights OR switch lights OR turn on the lights
+	This updates the description to show what you can see now.
+->open toolbox
+	This will allow the player to take from the toolbox.
+->take crowbar
+	Crowbar is added to the player’s inventory
+->smash window
+	Skill check happens on whether or not you are strong enough to do this. If you fail this, the game says that you failed and you have a chance to escape. If you pass this, then a message is printed out saying that there is a GPS on the dashboard. 
+STATUS: Passed
+
+->turn on lights OR turn lights OR switch lights OR turn on the lights
+	This updates the description to show what you can see now.
+->open toolbox
+	This will allow the player to take from the toolbox.
+->take crowbar
+	Crowbar is added to the player’s inventory
+->smash window
+	Skill check happens on whether or not you are strong enough to do this
+->take GPS
+	GPS is added to the player’s inventory
+STATUS: Passed
+
+->turn on lights OR turn lights OR switch lights OR turn on the lights
+	This updates the description to show what you can see now.
+->take speakers OR take bikes
+	The program outputs that these are too heavy to pick up and take out.
+STATUS: Passed
+
+->turn on lights OR turn lights OR switch lights OR turn on the lights
+	This updates the description to show what you can see now.
+->take crowbar OR smash window OR take cash
+	All of these commands will display a message saying that you cannot do that yet.
+STATUS: Passed
+
+->turn on lights OR turn lights OR switch lights OR turn on the lights
+	This updates the description to show what you can see now.
+->move boxes
+	This causes a skill check against your strength. If you pass then it displays a message that there is some cash on the ground. If you fail, then it will say you were caught and you have a chance to escape.
+STATUS: Passed
+
+->turn on lights OR turn lights OR switch lights OR turn on the lights
+	This updates the description to show what you can see now.
+->move boxes
+	This causes a skill check against your strength. If you pass then it displays a message that there is some cash on the ground. If you fail, then it will say you were caught and you have a chance to escape.
+->take cash
+	Cash is added to your inventory.
+STATUS: Passed
