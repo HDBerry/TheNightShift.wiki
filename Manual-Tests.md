@@ -157,6 +157,20 @@ GUI Test - Kunal Lanjewar
   Result: Failed
  
 ******************************************************************
+Tests for escaping
+After failing to get an item, type escape.
+The dice will roll and if you roll under your luck, you will escape.
+If you roll over your luck, you will get caught.
+After escaping or getting caught, the game is over.
+
+Status: Passed
+******************************************************************
+Tests for Leaderboard
+Create a new character. Go inside. Go basement. Take vault. Close game. Open game, view leaderboard.
+Leaderboard shows character with level and total value of inventory. It also shows if the character was caught or escaped if the game is over for that character.
+
+Status: Passed
+******************************************************************
 Tests for Garage.java
 Once a character is created, navigate from the outside to the garage by
 ->go inside ->go kitchen ->go garage.
