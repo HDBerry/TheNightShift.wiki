@@ -303,3 +303,66 @@ Status: Passed
 Look computer
 * Output "Computer, mouse, keyboard, and monitor--what more could you need?"
 Status: Passed
+
+******************************************************************
+
+Tests for bedroom.java - Kunal Lanjewar
+
+1. Once I created a new character, I go inside the bedroom by typing following
+->go inside -> go bedroom
+
+STATUS: Passed
+
+Once in the Bedroom, here are the different tests I performed:
+
+2. Now I search or explore or find for vacuum cleaner  
+-> search vacuum
+-> find vacuum
+-> look vacuum 
+
+This should give you a message that you found roomba.
+STATUS: Passed
+
+3. Now if I type "take roomba", It should roll dice and I should be get it or fail depending on the dice.
+-> STATUS: Passed
+
+4. Now I search or explore or find for entertainment   
+-> search entertainment
+-> find entertainment
+-> look entertainment 
+
+This should give you a message that you found tv.
+STATUS: Passed
+
+5. Now if I type take tv, It should roll dice and I should be get it or fail depending on the dice.
+ STATUS: Passed
+
+6. Now I search or explore or find for game 
+-> search game
+-> find playstation
+-> look fun 
+
+This should give you a message that you found playstation.
+STATUS: Passed
+
+7. Now if I type "take playstation", It should roll dice and I should be get it or fail depending on the dice.
+ STATUS: Passed
+
+8. Now I search or explore or find for wall   
+-> search wall
+-> find painting
+-> look wall 
+
+This should give you a message that you found painting.
+STATUS: Passed
+
+9. Now if I type take painting, It should roll dice and I should be get it or fail depending on the dice.
+ STATUS: Passed
+
+10. If you fail, you should escape by typing escape.
+-> escape
+STATUS: Passed
+
+
+
+
