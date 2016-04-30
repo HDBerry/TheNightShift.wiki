@@ -2,19 +2,24 @@
 
 Sprint 3: In-Progress 
 
-1. Implement individual rooms
+1. Implement individual rooms --> Done
+     LivingRoom (Dustin) --> Done
+     Basement (Connor) --> Done
+     Garage (Trevor) --> Done
+     Bedroom (Kunal) --> Done
+     Kitchen (Eric) --> Done
 
-2. Implement Skill checks
+2. Implement Skill checks (Dustin) --> Done
 
-3. Implement leaderboard
+3. Implement leaderboard (Connor) --> Done
 
-4. Delete Character
+4. Delete Character --> No longer a requirement
 
-5. Award Experience
+5. Award Experience (Connor) --> Done
 
-6. Build Executable
+6. Build Executable (Connor) --> Done
 
-7. Test Manual/JUnit
+7. Test Manual/JUnit (All) --> Done
 
 Sprint 2: Completed
 
