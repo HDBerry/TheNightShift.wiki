@@ -1,6 +1,6 @@
 ## Feature Backlog:
 
-Sprint 3: In-Progress 
+Sprint 3: Completed 
 
 1. Implement individual rooms --> Done
      LivingRoom (Dustin) --> Done
