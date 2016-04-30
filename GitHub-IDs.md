@@ -2,7 +2,7 @@
 
 Connor Nelson: ConnorNelson
 
-Dustin Rosebery: HDBerry
+Dustin Rosebery: HDBerry and dustinrosebery
 
 Eric Gottfried: soniceric
 
