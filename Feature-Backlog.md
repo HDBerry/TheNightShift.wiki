@@ -3,10 +3,15 @@
 Sprint 3: Completed 
 
 1. Implement individual rooms --> Done
+     
      LivingRoom (Dustin) --> Done
+
      Basement (Connor) --> Done
+
      Garage (Trevor) --> Done
+
      Bedroom (Kunal) --> Done
+
      Kitchen (Eric) --> Done
 
 2. Implement Skill checks (Dustin) --> Done
